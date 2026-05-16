@@ -78,11 +78,8 @@ app/
 📸 Screenshots
 
 Add your screenshots here in GitHub README:
+<img width="720" height="1600" alt="WhatsApp Image 2026-05-16 at 7 42 53 PM (1)" src="https://github.com/user-attachments/assets/1af4d784-89bb-4256-b323-6325c62ecc5b" />
 
-<img width="720" height="1600" alt="WhatsApp Image 2026-04-29 at 11 39 55 AM" src="https://github.com/user-attachments/assets/68fbf8d2-68d9-425f-9f33-fef8ddf4f2c2" />
-<img width="1080" height="2400" alt="WhatsApp Image 2026-04-29 at 11 40 53 AM" src="https://github.com/user-attachments/assets/d3d930f1-0679-4be3-ba5c-e95b75b8c520" />
-<img width="1080" height="2400" alt="WhatsApp Image 2026-04-29 at 11 39 55 AM (2)" src="https://github.com/user-attachments/assets/adcf60bd-8582-4f23-b15f-acd3a2eb9e3c" />
-<img width="1080" height="2400" alt="WhatsApp Image 2026-04-29 at 11 39 55 AM (1)" src="https://github.com/user-attachments/assets/afa62762-710c-459e-8c55-ccf41de8378a" />
 🧪 Testing
 Tested using Android Emulator
 Tested on real Android devices
